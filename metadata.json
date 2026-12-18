@@ -1,0 +1,6 @@
+{
+  "name": "Titanic Exploratory Data Analysis",
+  "description": "Interactive Exploratory Data Analysis dashboard, data cleaning studio, statistical report generator, and executable Python Pandas notebook for the Titanic passenger dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
